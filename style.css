@@ -1,20 +1,53 @@
 body {
-  display: flex;
+  display: flex; 
   justify-content: center;
   align-items: center;
   font-family: monospace, sans-serif;
   margin: 20px;
   text-align: center;
-  background-color: #ECD89C;
+  background-color: #ebbdf7;
 }
 
-#container1{
+.emotion-container {
+  display: block;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-color: #F4E5B1;
-  height: 700px;
+  background-image: url(./images/pixel-background.jpg);
+  background-image: no-repeat;
+  background-image: cover;
+  padding: 20px;
+  height: 600px;
   width: 500px;
   border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.emotion-container .write-emotion {
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.emotion-container .feelingInput {
+  width: 300px;
+  height: 30px;
+  margin: 10px;
+  padding: 5px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.emotion-container .submitFeeling {
+  width: 100px;
+  height: 35px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
 }

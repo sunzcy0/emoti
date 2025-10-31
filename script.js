@@ -12,7 +12,7 @@ const emotionAnxious = [
 ]; // Array de versos para ansiedad
 
 function getVerse() {
-  const feelingInput = document.getElementById('feelingInput').value.toLowerCase();
+  const feelingInput = document.getElementById('submitFeeling').value.toLowerCase();
 
   if (feelingInput.includes('triste') || feelingInput.includes('deprimido')) {
     displayVerse(emotionSad);
@@ -27,3 +27,4 @@ function getVerse() {
   }
 
 }
+
